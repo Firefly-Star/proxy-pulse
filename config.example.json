@@ -1,0 +1,22 @@
+{
+  "upstream": {
+    "host": "127.0.0.1",
+    "port": 1080,
+    "username": "your_username",
+    "password": "your_password"
+  },
+  "local_relay": {
+    "enabled": true,
+    "host": "127.0.0.1",
+    "port": 10808
+  },
+  "probe": {
+    "interval_sec": 2.0,
+    "timeout_sec": 5.0,
+    "target_host": "www.gstatic.com",
+    "target_port": 80,
+    "target_path": "/generate_204"
+  },
+  "history_points": 120,
+  "minimize_to_tray_on_close": true
+}
